@@ -118,7 +118,7 @@ class main1():
             print(self.dfcsv)
             with open("dentaldatabase.txt","a") as self.file:
                 self.file.write(f"{self.dfcsv}\n \n")
-start =t()
+
 pname = input("enter the name: ")
 pproblem = input("enter your problem: ")
 pid = input("enter the patient id: ")
@@ -138,8 +138,6 @@ a.dentaildata()
 # option=int(input("Enter your option: "))
 a.casualty()
 a.casualtydata()
-end=t()
-et=(end-start)*1000000
-print(f"execution time {et:.2f}")
+
 
 
